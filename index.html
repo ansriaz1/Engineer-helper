@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Logic Helper</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<h1>🧠 Digital Logic Helper</h1>
+
+<div class="container">
+
+<h2>Number System Converter</h2>
+
+<input id="numberInput" placeholder="Enter number">
+
+<select id="fromBase">
+<option value="2">Binary</option>
+<option value="10">Decimal</option>
+<option value="16">Hex</option>
+</select>
+
+<button onclick="convertNumber()">Convert</button>
+
+<p id="convertResult"></p>
+
+</div>
+
+
+<div class="container">
+
+<h2>Truth Table Generator</h2>
+
+<input id="variables" placeholder="Variables (example: A,B,C)">
+<input id="expression" placeholder="Expression (example: A && B || C)">
+
+<button onclick="generateTruth()">Generate</button>
+
+<div id="truthTable"></div>
+
+</div>
+
+
+<div class="container">
+
+<h2>K-Map Solver</h2>
+
+<select id="kvars">
+<option value="2">2 Variables</option>
+<option value="3">3 Variables</option>
+<option value="4">4 Variables</option>
+</select>
+
+<input id="minterms" placeholder="Enter minterms (example: 1,3,5,7)">
+
+<button onclick="solveKmap()">Solve</button>
+
+<p id="kmapResult"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
